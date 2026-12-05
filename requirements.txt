@@ -1,0 +1,7 @@
+# Python 3.10+ (testado com 3.12)
+selenium>=4.6            # 4.6+ traz o Selenium Manager: baixa/acha o chromedriver sozinho (sem webdriver-manager)
+requests>=2.31
+python-dotenv>=1.0
+python-dateutil>=2.8
+truststore>=0.9          # HTTPS verificado com os certificados do sistema (Windows), inclusive atrás de proxy corporativo
+keyring>=25              # segredos no Cofre de Credenciais do Windows (cofre.py)

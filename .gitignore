@@ -1,0 +1,43 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.exemplo
+
+# Perfil persistente do Chrome (cookies de sessão já aprovada no MFA)
+PerfilChrome/
+Perfil*/
+*-profile/
+
+# Dados: planilhas, exportações, bancos, estado
+*.db
+*.sqlite
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.json
+*.lock
+
+# Saídas: logs, prints, PDFs, diagnósticos
+*.log
+logs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+diagnostico_plataforma/
+prints/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Sistema/editor
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
